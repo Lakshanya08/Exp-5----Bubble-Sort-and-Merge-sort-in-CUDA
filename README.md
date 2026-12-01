@@ -1,4 +1,8 @@
 # Exp5 Bubble Sort and Merge sort in CUDA
+## NAME: LAKSHANYA.N
+## REGISTER NUMBER: 212224230136
+## DATE:30/11/2026
+## EXP.NO: 05
 **Objective:**
 Implement Bubble Sort and Merge Sort on the GPU using CUDA, analyze the efficiency of this sorting algorithm when parallelized, and explore the limitations of Bubble Sort and Merge Sort for large datasets.
 ## AIM:
@@ -27,6 +31,9 @@ c. Comparison:
 Compare the performance of the CUDA-based Bubble Sort and Merge Sort with a CPU-based Bubble Sort and Merge Sort implementation.
 Discuss the differences in execution time and explain the limitations of Bubble Sort and Merge Sort when parallelized on the GPU.
 ## PROGRAM:
+```
+!apt-get install -y nvidia-cuda-toolkit
+```
 ```
 %%writefile sorting.cu
 #include <stdio.h>
